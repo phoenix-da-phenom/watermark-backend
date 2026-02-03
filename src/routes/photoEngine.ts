@@ -7,4 +7,7 @@ const router = express.Router();
 router.post("/upload", uploadHandler);
 
 
+export default router
+
+
 

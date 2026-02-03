@@ -31,7 +31,7 @@ app.use(express.json())
 /*connectDB();*/
 
 //Route declaration
-app.use("/api/upload", photoEngine);
+app.use("/api/upload", phot);
 
 
 
